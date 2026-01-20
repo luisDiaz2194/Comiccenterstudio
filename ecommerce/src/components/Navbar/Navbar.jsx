@@ -1,19 +1,23 @@
 import { Link } from "react-router-dom"
 import './Navbar.css'
 import { FaCartArrowDown } from "react-icons/fa";
-import { CiSearch } from "react-icons/ci";
+import { FaSearch } from "react-icons/fa";
+import { MdMusicNote } from "react-icons/md";
+import { IoHome } from "react-icons/io5";
+import { MdPictureInPicture } from "react-icons/md";
+import { GiPyromaniac } from "react-icons/gi";
 
 const Navbar = () => {
   return (
 	<section className="header">
 		<div className="top">
-			<h1 className="logo">Comic<span className="secondspan">centerstudio</span></h1>
+		<Link to='/'>
+			<h1 className="logo">Comic<span className="secondspan">centerstudio</span></h1></Link>
 			<div className="icons">
 				<button className="search-button">
-					<CiSearch/>
+					<FaSearch />
 				</button>
 				<Link to='/carrito' className="cart-icon">
-				<i className="fas fa-shopping-cart"></i>
 				<FaCartArrowDown/>
 				<span className="counter">0</span>
 				</Link>
@@ -21,17 +25,25 @@ const Navbar = () => {
 		</div>
 		<nav className="navbar">
 			<ul className="nav-links">
-				<li>
-					<Link to="/">Home</Link>
+				<li className="nav-link-item">
+					<Link to="/">
+					<IoHome/>
+					Home</Link>
 				</li>	
-				<li>
-					<Link to="/anime">Anime</Link>
+				<li className="nav-link-item">
+					<Link to="/anime">
+					<GiPyromaniac/>
+					Anime</Link>
 				</li>
-				<li>
-					<Link to="/contacto">Música</Link>
+				<li className="nav-link-item">
+					<Link to="/contacto">
+					<MdMusicNote/>
+					Musica</Link>
 				</li>
-				<li>
-					<Link to="/cuadros">Cuadros</Link>
+				<li className="nav-link-item">
+					<Link to="/cuadros">
+					<MdPictureInPicture/>
+					Cuadros</Link>
 				</li>
 			</ul>
 		</nav>
